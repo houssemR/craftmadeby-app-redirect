@@ -1,6 +1,6 @@
 # craftmadeby-app-redirect
 
-A minimal GitHub Pages repo that redirects **craftmadeby.app** → **https://craftmadeby.com**
+A minimal GitHub Pages repo that redirects **craftmadeby.app** → **https://knitlo.com**
 
 ## How it works
 
@@ -8,7 +8,7 @@ The `index.html` uses both `<meta http-equiv="refresh">` and `window.location.re
 
 ## Setup checklist
 
-- [x] `index.html` — redirect page
+- [x] `index.html` and `404.html` — redirect pages
 - [x] `CNAME` — contains `craftmadeby.app`
 
 ## GitHub Pages settings (one-time)
